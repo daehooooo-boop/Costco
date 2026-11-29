@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T03:41:53.122Z",
+ "updatedAt": "2026-11-29T02:46:39.530Z",
  "basis": "코코달인 인기상품 순위",
  "items": [
   {
@@ -52,30 +52,6 @@
   },
   {
    "source": "cocodalin",
-   "itemNo": "660606",
-   "name": "BOSCH보쉬 활성탄에어컨필터 2개",
-   "category": "생활용품",
-   "salePrice": 19990,
-   "originalPrice": 25990,
-   "discount": 6000,
-   "discountRate": 23,
-   "startDate": "2026-11-23",
-   "endDate": "2026-12-06",
-   "image": "https://image.cocodalin.com/product/md/BOSCH%EB%B3%B4%EC%89%AC%20%ED%99%9C%EC%84%B1%ED%83%84%EC%97%90%EC%96%B4%EC%BB%A8%ED%95%84%ED%84%B0%202%EA%B0%9C.jpg",
-   "rank": 3,
-   "id": "item:660606",
-   "refs": [
-    {
-     "site": "cocodalin",
-     "url": "https://cocodalin.com/product/1030",
-     "salePrice": 19990,
-     "endDate": "2026-12-06",
-     "store": null
-    }
-   ]
-  },
-  {
-   "source": "cocodalin",
    "itemNo": "598362",
    "name": "손질고등어 원산지:국산 1KG",
    "category": "신선식품 · 빵",
@@ -86,7 +62,7 @@
    "startDate": "2026-11-23",
    "endDate": "2026-11-29",
    "image": "https://image.cocodalin.com/product/md/%EC%86%90%EC%A7%88%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%9B%90%EC%82%B0%EC%A7%80_%EA%B5%AD%EC%82%B0%201KG.jpg",
-   "rank": 4,
+   "rank": 3,
    "id": "item:598362",
    "refs": [
     {
@@ -94,6 +70,30 @@
      "url": "https://cocodalin.com/product/8422",
      "salePrice": 11190,
      "endDate": "2026-11-29",
+     "store": null
+    }
+   ]
+  },
+  {
+   "source": "cocodalin",
+   "itemNo": "660606",
+   "name": "BOSCH보쉬 활성탄에어컨필터 2개",
+   "category": "생활용품",
+   "salePrice": 19990,
+   "originalPrice": 25990,
+   "discount": 6000,
+   "discountRate": 23,
+   "startDate": "2026-11-23",
+   "endDate": "2026-12-06",
+   "image": "https://image.cocodalin.com/product/md/BOSCH%EB%B3%B4%EC%89%AC%20%ED%99%9C%EC%84%B1%ED%83%84%EC%97%90%EC%96%B4%EC%BB%A8%ED%95%84%ED%84%B0%202%EA%B0%9C.jpg",
+   "rank": 4,
+   "id": "item:660606",
+   "refs": [
+    {
+     "site": "cocodalin",
+     "url": "https://cocodalin.com/product/1030",
+     "salePrice": 19990,
+     "endDate": "2026-12-06",
      "store": null
     }
    ]
@@ -172,23 +172,23 @@
   },
   {
    "source": "cocodalin",
-   "itemNo": "567100",
-   "name": "OTTAVIO 포도씨유 1L X 4",
-   "category": "가공식품",
-   "salePrice": 21990,
-   "originalPrice": 27990,
-   "discount": 6000,
-   "discountRate": 21,
-   "startDate": "2026-11-09",
+   "itemNo": "686862",
+   "name": "우유크림 롤케익 MILK CREAM ROLL CAKE 1CT/PACK",
+   "category": "신선식품 · 빵",
+   "salePrice": 15990,
+   "originalPrice": 19990,
+   "discount": 4000,
+   "discountRate": 20,
+   "startDate": "2026-11-26",
    "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/OTTAVIO%ED%8F%AC%ED%86%A0%EC%94%A8%EC%9C%A01LX4.jpg",
+   "image": "https://image.cocodalin.com/product/md/%EC%9A%B0%EC%9C%A0%ED%81%AC%EB%A6%BC%20%EB%A1%A4%EC%BC%80%EC%9D%B5%20%20MILK%20CREAM%20ROLL%20CAKE%201CT_PACK.jpg",
    "rank": 8,
-   "id": "item:567100",
+   "id": "item:686862",
    "refs": [
     {
      "site": "cocodalin",
-     "url": "https://cocodalin.com/product/531",
-     "salePrice": 21990,
+     "url": "https://cocodalin.com/product/11864",
+     "salePrice": 15990,
      "endDate": "2026-11-29",
      "store": null
     }
@@ -220,23 +220,23 @@
   },
   {
    "source": "cocodalin",
-   "itemNo": "686862",
-   "name": "우유크림 롤케익 MILK CREAM ROLL CAKE 1CT/PACK",
-   "category": "신선식품 · 빵",
-   "salePrice": 15990,
-   "originalPrice": 19990,
-   "discount": 4000,
-   "discountRate": 20,
-   "startDate": "2026-11-26",
+   "itemNo": "567100",
+   "name": "OTTAVIO 포도씨유 1L X 4",
+   "category": "가공식품",
+   "salePrice": 21990,
+   "originalPrice": 27990,
+   "discount": 6000,
+   "discountRate": 21,
+   "startDate": "2026-11-09",
    "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/%EC%9A%B0%EC%9C%A0%ED%81%AC%EB%A6%BC%20%EB%A1%A4%EC%BC%80%EC%9D%B5%20%20MILK%20CREAM%20ROLL%20CAKE%201CT_PACK.jpg",
+   "image": "https://image.cocodalin.com/product/md/OTTAVIO%ED%8F%AC%ED%86%A0%EC%94%A8%EC%9C%A01LX4.jpg",
    "rank": 10,
-   "id": "item:686862",
+   "id": "item:567100",
    "refs": [
     {
      "site": "cocodalin",
-     "url": "https://cocodalin.com/product/11864",
-     "salePrice": 15990,
+     "url": "https://cocodalin.com/product/531",
+     "salePrice": 21990,
      "endDate": "2026-11-29",
      "store": null
     }

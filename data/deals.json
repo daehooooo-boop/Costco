@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-11-28T03:41:53.122Z",
- "today": "2026-11-28",
- "count": 576,
+ "updatedAt": "2026-11-29T02:46:39.530Z",
+ "today": "2026-11-29",
+ "count": 575,
  "items": [
   {
    "source": "cocodalin",
@@ -860,29 +860,6 @@
      "url": "https://cocodalin.com/product/9463",
      "salePrice": 7790,
      "endDate": "2026-11-29",
-     "store": null
-    }
-   ]
-  },
-  {
-   "source": "cocodalin",
-   "itemNo": "647731",
-   "name": "풀무원다논 그릭달지않은플레인 90GX16",
-   "category": "냉장 · 냉동",
-   "salePrice": 6490,
-   "originalPrice": 7990,
-   "discount": 1500,
-   "discountRate": 19,
-   "startDate": "2026-11-25",
-   "endDate": "2026-11-28",
-   "image": "https://image.cocodalin.com/product/sm/%ED%92%80%EB%AC%B4%EC%9B%90%EB%8B%A4%EB%85%BC%20%EA%B7%B8%EB%A6%AD%EB%8B%AC%EC%A7%80%EC%95%8A%EC%9D%80%ED%94%8C%EB%A0%88%EC%9D%B8%2090GX16.jpg",
-   "id": "item:647731",
-   "refs": [
-    {
-     "site": "cocodalin",
-     "url": "https://cocodalin.com/product/5017",
-     "salePrice": 6490,
-     "endDate": "2026-11-28",
      "store": null
     }
    ]
