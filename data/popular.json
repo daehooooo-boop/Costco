@@ -1,79 +1,7 @@
 {
- "updatedAt": "2026-11-29T02:46:39.530Z",
+ "updatedAt": "2026-11-30T03:06:30.174Z",
  "basis": "코코달인 인기상품 순위",
  "items": [
-  {
-   "source": "cocodalin",
-   "itemNo": "668884",
-   "name": "꼬막 비빔밥",
-   "category": "신선식품 · 빵",
-   "salePrice": null,
-   "originalPrice": null,
-   "discount": 3000,
-   "discountRate": null,
-   "startDate": "2026-11-16",
-   "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/%EA%BC%AC%EB%A7%89%20%EB%B9%84%EB%B9%94%EB%B0%A5.jpg",
-   "rank": 1,
-   "id": "item:668884",
-   "refs": [
-    {
-     "site": "cocodalin",
-     "url": "https://cocodalin.com/product/2896",
-     "salePrice": null,
-     "endDate": "2026-11-29",
-     "store": null
-    }
-   ]
-  },
-  {
-   "source": "cocodalin",
-   "itemNo": "680239",
-   "name": "크라스탄 유기농보리차 200G",
-   "category": "커피 · 차",
-   "salePrice": 10990,
-   "originalPrice": 13990,
-   "discount": 3000,
-   "discountRate": 21,
-   "startDate": "2026-11-02",
-   "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/%ED%81%AC%EB%9D%BC%EC%8A%A4%ED%83%84%20%EC%9C%A0%EA%B8%B0%EB%86%8D%EB%B3%B4%EB%A6%AC%EC%B0%A8%20200G.jpg",
-   "rank": 2,
-   "id": "item:680239",
-   "refs": [
-    {
-     "site": "cocodalin",
-     "url": "https://cocodalin.com/product/9822",
-     "salePrice": 10990,
-     "endDate": "2026-11-29",
-     "store": null
-    }
-   ]
-  },
-  {
-   "source": "cocodalin",
-   "itemNo": "598362",
-   "name": "손질고등어 원산지:국산 1KG",
-   "category": "신선식품 · 빵",
-   "salePrice": 11190,
-   "originalPrice": 13990,
-   "discount": 2800,
-   "discountRate": 20,
-   "startDate": "2026-11-23",
-   "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/%EC%86%90%EC%A7%88%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%9B%90%EC%82%B0%EC%A7%80_%EA%B5%AD%EC%82%B0%201KG.jpg",
-   "rank": 3,
-   "id": "item:598362",
-   "refs": [
-    {
-     "site": "cocodalin",
-     "url": "https://cocodalin.com/product/8422",
-     "salePrice": 11190,
-     "endDate": "2026-11-29",
-     "store": null
-    }
-   ]
-  },
   {
    "source": "cocodalin",
    "itemNo": "660606",
@@ -86,7 +14,7 @@
    "startDate": "2026-11-23",
    "endDate": "2026-12-06",
    "image": "https://image.cocodalin.com/product/md/BOSCH%EB%B3%B4%EC%89%AC%20%ED%99%9C%EC%84%B1%ED%83%84%EC%97%90%EC%96%B4%EC%BB%A8%ED%95%84%ED%84%B0%202%EA%B0%9C.jpg",
-   "rank": 4,
+   "rank": 1,
    "id": "item:660606",
    "refs": [
     {
@@ -100,144 +28,216 @@
   },
   {
    "source": "cocodalin",
-   "itemNo": "695088",
-   "name": "삼립 클래식화이트롤케익 430G",
-   "category": "신선식품 · 빵",
-   "salePrice": 6990,
-   "originalPrice": 8990,
-   "discount": 2000,
-   "discountRate": 22,
-   "startDate": "2026-11-02",
-   "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/%EC%82%BC%EB%A6%BD%20%ED%81%B4%EB%9E%98%EC%8B%9D%ED%99%94%EC%9D%B4%ED%8A%B8%EB%A1%A4%EC%BC%80%EC%9D%B5%20430G.jpg",
-   "rank": 5,
-   "id": "item:695088",
-   "refs": [
-    {
-     "site": "cocodalin",
-     "url": "https://cocodalin.com/product/11848",
-     "salePrice": 6990,
-     "endDate": "2026-11-29",
-     "store": null
-    }
-   ]
-  },
-  {
-   "source": "cocodalin",
-   "itemNo": "653874",
-   "name": "수플레치즈케익 SOUFFLE CHEESE CAKE",
-   "category": "신선식품 · 빵",
-   "salePrice": 15490,
-   "originalPrice": 18990,
-   "discount": 3500,
-   "discountRate": 18,
-   "startDate": "2026-11-23",
-   "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/%EC%88%98%ED%94%8C%EB%A0%88%EC%B9%98%EC%A6%88%EC%BC%80%EC%9E%84%20SOUFFLE%20CHEESE%20CAKE.jpg",
-   "rank": 6,
-   "id": "item:653874",
-   "refs": [
-    {
-     "site": "cocodalin",
-     "url": "https://cocodalin.com/product/905",
-     "salePrice": 15490,
-     "endDate": "2026-11-29",
-     "store": null
-    }
-   ]
-  },
-  {
-   "source": "cocodalin",
-   "itemNo": "797684",
-   "name": "BELGIOIOSO 부라타 치즈 453G 원산지:미국",
-   "category": "냉장 · 냉동",
-   "salePrice": 10990,
-   "originalPrice": 13990,
-   "discount": 3000,
+   "itemNo": "584857",
+   "name": "HEINEKEN 캔맥주 500ML X 8캔",
+   "category": "음료 · 주류",
+   "salePrice": 12690,
+   "originalPrice": 15990,
+   "discount": 3300,
    "discountRate": 21,
-   "startDate": "2026-11-23",
-   "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/BELGIOIOSO%20%EB%B6%80%EB%9D%BC%ED%83%80%20%EC%B9%98%EC%A6%88%20453G%20%EC%9B%90%EC%82%B0%EC%A7%80_%EB%AF%B8%EA%B5%AD.jpg",
-   "rank": 7,
-   "id": "item:797684",
+   "startDate": "2026-10-28",
+   "endDate": "2026-11-30",
+   "image": "https://image.cocodalin.com/product/md/HEINEKEN%20%EC%BA%94%EB%A7%A5%EC%A3%BC%20500ML%20X%208%EC%BA%94.jpg",
+   "rank": 2,
+   "id": "item:584857",
    "refs": [
     {
      "site": "cocodalin",
-     "url": "https://cocodalin.com/product/11211",
-     "salePrice": 10990,
-     "endDate": "2026-11-29",
+     "url": "https://cocodalin.com/product/1075",
+     "salePrice": 12690,
+     "endDate": "2026-11-30",
      "store": null
     }
    ]
   },
   {
    "source": "cocodalin",
-   "itemNo": "686862",
-   "name": "우유크림 롤케익 MILK CREAM ROLL CAKE 1CT/PACK",
-   "category": "신선식품 · 빵",
-   "salePrice": 15990,
-   "originalPrice": 19990,
-   "discount": 4000,
+   "itemNo": "695909",
+   "name": "상하목장 유기농 파우치그릭요거트 120G X 12 (사과케일)",
+   "category": "냉장 · 냉동",
+   "salePrice": 13590,
+   "originalPrice": 16990,
+   "discount": 3400,
    "discountRate": 20,
-   "startDate": "2026-11-26",
-   "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/%EC%9A%B0%EC%9C%A0%ED%81%AC%EB%A6%BC%20%EB%A1%A4%EC%BC%80%EC%9D%B5%20%20MILK%20CREAM%20ROLL%20CAKE%201CT_PACK.jpg",
-   "rank": 8,
-   "id": "item:686862",
+   "startDate": "2026-11-19",
+   "endDate": "2026-12-02",
+   "image": "https://image.cocodalin.com/product/md/%EC%83%81%ED%95%98%EB%AA%A9%EC%9E%A5%20%EC%9C%A0%EA%B8%B0%EB%86%8D%20%ED%8C%8C%EC%9A%B0%EC%B9%98%EA%B7%B8%EB%A6%AD%EC%9A%94%EA%B1%B0%ED%8A%B8%20120G%20X%2012%20(%EC%82%AC%EA%B3%BC%EC%BC%80%EC%9D%BC).jpg",
+   "rank": 3,
+   "id": "item:695909",
    "refs": [
     {
      "site": "cocodalin",
-     "url": "https://cocodalin.com/product/11864",
-     "salePrice": 15990,
-     "endDate": "2026-11-29",
+     "url": "https://cocodalin.com/product/12167",
+     "salePrice": 13590,
+     "endDate": "2026-12-02",
      "store": null
     }
    ]
   },
   {
    "source": "cocodalin",
-   "itemNo": "519416",
-   "name": "부위명 : 삼겹살 원산지 : 국산냉장돈육 KG당단가",
-   "category": "신선식품 · 빵",
-   "salePrice": 22490,
-   "originalPrice": 29490,
-   "discount": 7000,
+   "itemNo": "695737",
+   "name": "SENSODYNE센소다인 멀티케어 EX 치약 100G X 5개",
+   "category": "건강 · 미용",
+   "salePrice": 17490,
+   "originalPrice": 22990,
+   "discount": 5500,
    "discountRate": 24,
    "startDate": "2026-11-23",
-   "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/%EB%B6%80%EC%9C%84%EB%AA%85_%EC%82%BC%EA%B2%B9%EC%82%B4%20%EC%9B%90%EC%82%B0%EC%A7%80_%EA%B5%AD%EC%82%B0%EB%83%89%EC%9E%A5%EB%8F%88%EC%9C%A1%20KG%EB%8B%B9%EB%8B%A8%EA%B0%80.jpg",
-   "rank": 9,
-   "id": "item:519416",
+   "endDate": "2026-12-06",
+   "image": "https://image.cocodalin.com/product/md/SENSODYNE%EC%84%BC%EC%86%8C%EB%8B%A4%EC%9D%B8%20%EB%A9%80%ED%8B%B0%EC%BC%80%EC%96%B4%20EX%20%EC%B9%98%EC%95%BD%20100G%20X%205%EA%B0%9C.jpg",
+   "rank": 4,
+   "id": "item:695737",
    "refs": [
     {
      "site": "cocodalin",
-     "url": "https://cocodalin.com/product/3840",
-     "salePrice": 22490,
-     "endDate": "2026-11-29",
+     "url": "https://cocodalin.com/product/12013",
+     "salePrice": 17490,
+     "endDate": "2026-12-06",
      "store": null
     }
    ]
   },
   {
    "source": "cocodalin",
-   "itemNo": "567100",
-   "name": "OTTAVIO 포도씨유 1L X 4",
-   "category": "가공식품",
-   "salePrice": 21990,
-   "originalPrice": 27990,
-   "discount": 6000,
-   "discountRate": 21,
-   "startDate": "2026-11-09",
-   "endDate": "2026-11-29",
-   "image": "https://image.cocodalin.com/product/md/OTTAVIO%ED%8F%AC%ED%86%A0%EC%94%A8%EC%9C%A01LX4.jpg",
-   "rank": 10,
-   "id": "item:567100",
+   "itemNo": "678782",
+   "name": "산토리위스키 가쿠빈 700ML",
+   "category": "음료 · 주류",
+   "salePrice": 27490,
+   "originalPrice": 32590,
+   "discount": 5100,
+   "discountRate": 16,
+   "startDate": "2026-10-22",
+   "endDate": "2026-12-04",
+   "image": "https://image.cocodalin.com/product/md/%EC%82%B0%ED%86%A0%EB%A6%AC%EC%9C%84%EC%8A%A4%ED%82%A4%20%EA%B0%80%EC%BF%A0%EB%B9%88%20700ML.jpg",
+   "rank": 5,
+   "id": "item:678782",
    "refs": [
     {
      "site": "cocodalin",
-     "url": "https://cocodalin.com/product/531",
-     "salePrice": 21990,
-     "endDate": "2026-11-29",
+     "url": "https://cocodalin.com/product/10177",
+     "salePrice": 27490,
+     "endDate": "2026-12-04",
+     "store": null
+    }
+   ]
+  },
+  {
+   "source": "cocodalin",
+   "itemNo": "663070",
+   "name": "AESTURA 에스트라 아토베리어365 크림플러스 90ML X 2",
+   "category": "건강 · 미용",
+   "salePrice": 45990,
+   "originalPrice": 57990,
+   "discount": 12000,
+   "discountRate": 21,
+   "startDate": "2026-11-23",
+   "endDate": "2026-12-06",
+   "image": "https://image.cocodalin.com/product/md/AESTURA%20%EC%97%90%EC%8A%A4%ED%8A%B8%EB%9D%BC%20%EC%95%84%ED%86%A0%EB%B2%A0%EB%A6%AC%EC%96%B4365%20%ED%81%AC%EB%A6%BC%ED%94%8C%EB%9F%AC%EC%8A%A4%2090ML%20X%202.jpg",
+   "rank": 6,
+   "id": "item:663070",
+   "refs": [
+    {
+     "site": "cocodalin",
+     "url": "https://cocodalin.com/product/6538",
+     "salePrice": 45990,
+     "endDate": "2026-12-06",
+     "store": null
+    }
+   ]
+  },
+  {
+   "source": "cocodalin",
+   "itemNo": "693675",
+   "name": "SENKA 센카 퍼펙트 휩 클렌저 120G X 3 + 50G",
+   "category": "건강 · 미용",
+   "salePrice": 15490,
+   "originalPrice": 19490,
+   "discount": 4000,
+   "discountRate": 21,
+   "startDate": "2026-11-23",
+   "endDate": "2026-12-06",
+   "image": "https://image.cocodalin.com/product/md/SENKA%20%EC%84%BC%EC%B9%B4%20%ED%8D%BC%ED%8E%99%ED%8A%B8%20%ED%9C%A9%20%ED%81%B4%EB%A0%8C%EC%A0%80%20120G%20X%203%20_%2050G.jpg",
+   "rank": 7,
+   "id": "item:693675",
+   "refs": [
+    {
+     "site": "cocodalin",
+     "url": "https://cocodalin.com/product/11376",
+     "salePrice": 15490,
+     "endDate": "2026-12-06",
+     "store": null
+    }
+   ]
+  },
+  {
+   "source": "cocodalin",
+   "itemNo": "675201",
+   "name": "BRITA 브리타 막스트라프로필터 6P, 독일산",
+   "category": "주방 · 욕실",
+   "salePrice": 33590,
+   "originalPrice": 41990,
+   "discount": 8400,
+   "discountRate": 20,
+   "startDate": "2026-11-16",
+   "endDate": "2026-12-06",
+   "image": "https://image.cocodalin.com/product/md/BRITA%20%EB%B8%8C%EB%A6%AC%ED%83%80%20%EB%A7%89%EC%8A%A4%ED%8A%B8%EB%9D%BC%ED%94%84%EB%A1%9C%ED%95%84%ED%84%B0%206P,%20%EB%8F%85%EC%9D%BC%EC%82%B0.jpg",
+   "rank": 8,
+   "id": "item:675201",
+   "refs": [
+    {
+     "site": "cocodalin",
+     "url": "https://cocodalin.com/product/8063",
+     "salePrice": 33590,
+     "endDate": "2026-12-06",
+     "store": null
+    }
+   ]
+  },
+  {
+   "source": "cocodalin",
+   "itemNo": "651776",
+   "name": "JIM BEAM 버번위스키 1L",
+   "category": "음료 · 주류",
+   "salePrice": 24990,
+   "originalPrice": 35490,
+   "discount": 10500,
+   "discountRate": 30,
+   "startDate": "2026-10-22",
+   "endDate": "2026-12-04",
+   "image": "https://image.cocodalin.com/product/md/JIM%20BEAM%20%EB%B2%84%EB%B2%88%EC%9C%84%EC%8A%A4%ED%82%A4%201L.jpg",
+   "rank": 9,
+   "id": "item:651776",
+   "refs": [
+    {
+     "site": "cocodalin",
+     "url": "https://cocodalin.com/product/9509",
+     "salePrice": 24990,
+     "endDate": "2026-12-04",
+     "store": null
+    }
+   ]
+  },
+  {
+   "source": "cocodalin",
+   "itemNo": "684832",
+   "name": "인라이프 포켓용핫팩 170G X 30개",
+   "category": "생활용품",
+   "salePrice": 10490,
+   "originalPrice": 12990,
+   "discount": 2500,
+   "discountRate": 19,
+   "startDate": "2026-11-23",
+   "endDate": "2026-12-13",
+   "image": "https://image.cocodalin.com/product/md/%EC%9D%B8%EB%9D%BC%EC%9D%B4%ED%94%84%20%ED%8F%AC%EC%BC%93%EC%9A%A9%ED%95%AB%ED%8C%A9%20170G%20X%2030%EA%B0%9C.jpg",
+   "rank": 10,
+   "id": "item:684832",
+   "refs": [
+    {
+     "site": "cocodalin",
+     "url": "https://cocodalin.com/product/10145",
+     "salePrice": 10490,
+     "endDate": "2026-12-13",
      "store": null
     }
    ]
