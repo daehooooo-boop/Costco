@@ -4,6 +4,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { COSTPICK_CATEGORIES, parseCocodalinList, parseCostpickHoliday, parseCostpickList } from "../src/lib/collect/parsers";
 import { fillDerived, mergeDeals, todayKST } from "../src/lib/core";
+import { FEATURES } from "../src/lib/site";
 import type { Announced, Deal, ISODate, Meta, RawDeal, Store } from "../src/lib/types";
 
 const DATA = new URL("../data/", import.meta.url);
@@ -88,7 +89,14 @@ async function main() {
   delete meta.sample;
   const { stores } = await readJSON<{ stores: Store[] }>("stores.json", { stores: [] });
 
-  const [coco, cp, hol] = await Promise.allSettled([collectCocodalin(), collectCostpick(today), collectHolidays(stores, today)]);
+  // 할인·인기 목록은 FEATURES.thirdPartyDeals가 꺼져 있으면 가져오지도, 저장하지도 않는다(공개 저장소에 남지 않게)
+  const off = Promise.reject(new Error("꺼짐 (FEATURES.thirdPartyDeals)"));
+  off.catch(() => {});
+  const [coco, cp, hol] = await Promise.allSettled([
+    FEATURES.thirdPartyDeals ? collectCocodalin() : off,
+    FEATURES.thirdPartyDeals ? collectCostpick(today) : off,
+    collectHolidays(stores, today),
+  ]);
 
   const note = (key: string, settled: PromiseSettledResult<unknown>, count?: number) => {
     const prev = meta.sources[key];
@@ -98,28 +106,35 @@ async function main() {
         : { ok: false, at: today, lastOk: prev?.lastOk ?? null, error: settled.status === "rejected" ? String(settled.reason?.message ?? settled.reason) : `결과 ${count ?? 0}개 (사이트 구조 변경 의심)` };
   };
 
-  // 할인상품
-  const prev = await readJSON<{ items: Deal[] }>("deals.json", { items: [] });
-  const cocoDeals = coco.status === "fulfilled" && coco.value.deals.length >= MIN_DEALS ? coco.value.deals : null;
-  const cpDeals = cp.status === "fulfilled" && cp.value.length >= MIN_DEALS ? cp.value : null;
-  note("cocodalin", coco, coco.status === "fulfilled" ? (cocoDeals?.length ?? coco.value.deals.length) : undefined);
-  note("costpick", cp, cp.status === "fulfilled" ? (cpDeals?.length ?? cp.value.length) : undefined);
-  if (!cocoDeals) meta.sources.cocodalin.ok = false;
-  if (!cpDeals) meta.sources.costpick.ok = false;
+  if (!FEATURES.thirdPartyDeals) {
+    await writeJSON("deals.json", { updatedAt: startedAt, today, count: 0, items: [] });
+    await writeJSON("popular.json", { updatedAt: startedAt, basis: "", items: [] });
+    delete meta.sources.cocodalin;
+    delete meta.sources.costpick;
+  } else {
+    // 할인상품
+    const prev = await readJSON<{ items: Deal[] }>("deals.json", { items: [] });
+    const cocoDeals = coco.status === "fulfilled" && coco.value.deals.length >= MIN_DEALS ? coco.value.deals : null;
+    const cpDeals = cp.status === "fulfilled" && cp.value.length >= MIN_DEALS ? cp.value : null;
+    note("cocodalin", coco, coco.status === "fulfilled" ? (cocoDeals?.length ?? coco.value.deals.length) : undefined);
+    note("costpick", cp, cp.status === "fulfilled" ? (cpDeals?.length ?? cp.value.length) : undefined);
+    if (!cocoDeals) meta.sources.cocodalin.ok = false;
+    if (!cpDeals) meta.sources.costpick.ok = false;
 
-  if (cocoDeals || cpDeals) {
-    const items = mergeDeals([cocoDeals ?? previousFrom(prev.items, "cocodalin"), cpDeals ?? previousFrom(prev.items, "costpick")])
-      .map((d) => ({ ...fillDerived(d), image: null })) // 상품 사진(출처·제조사 저작물)은 저장하지 않는다
-      .filter((d) => !d.endDate || d.endDate >= today);
-    await writeJSON("deals.json", { updatedAt: startedAt, today, count: items.length, items });
-    console.log(`할인상품 ${items.length}개 (코코달인 ${cocoDeals?.length ?? "이전값"}, 코스트픽 ${cpDeals?.length ?? "이전값"})`);
-  }
+    if (cocoDeals || cpDeals) {
+      const items = mergeDeals([cocoDeals ?? previousFrom(prev.items, "cocodalin"), cpDeals ?? previousFrom(prev.items, "costpick")])
+        .map((d) => ({ ...fillDerived(d), image: null })) // 상품 사진(출처·제조사 저작물)은 저장하지 않는다
+        .filter((d) => !d.endDate || d.endDate >= today);
+      await writeJSON("deals.json", { updatedAt: startedAt, today, count: items.length, items });
+      console.log(`할인상품 ${items.length}개 (코코달인 ${cocoDeals?.length ?? "이전값"}, 코스트픽 ${cpDeals?.length ?? "이전값"})`);
+    }
 
-  // 인기상품
-  if (coco.status === "fulfilled" && coco.value.popular.length >= 5) {
-    const items = mergeDeals([coco.value.popular.slice(0, 10)]).map((d) => ({ ...fillDerived(d), image: null }));
-    await writeJSON("popular.json", { updatedAt: startedAt, basis: "코코달인 인기상품 순위", items });
-    console.log(`인기상품 ${items.length}개`);
+    // 인기상품
+    if (coco.status === "fulfilled" && coco.value.popular.length >= 5) {
+      const items = mergeDeals([coco.value.popular.slice(0, 10)]).map((d) => ({ ...fillDerived(d), image: null }));
+      await writeJSON("popular.json", { updatedAt: startedAt, basis: "코코달인 인기상품 순위", items });
+      console.log(`인기상품 ${items.length}개`);
+    }
   }
 
   // 지점 공지 휴무
