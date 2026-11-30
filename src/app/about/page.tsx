@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FAQ, SITE } from "@/lib/site";
+import { FAQ, FEATURES, SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "소개·자주 묻는 질문",
-  description: "이번 주 코스트코가 어떤 서비스인지, 휴무일·할인 정보를 어디서 언제 가져오는지, 개인정보와 상표·저작권 고지를 정리했어요.",
+  description: "이번 주 코스트코가 어떤 서비스인지, 휴무일 정보를 어디서 언제 가져오는지, 개인정보와 상표·저작권 고지를 정리했어요.",
   alternates: { canonical: "/about" },
 };
 
@@ -28,8 +28,7 @@ export default function About() {
         <header className="flex flex-col gap-2">
           <h1 className="text-[22px] font-bold tracking-tight">{SITE.name} 소개</h1>
           <p>
-            {SITE.name}는 코스트코 코리아 20개 지점의 휴무일과 영업시간, 이번 주 할인상품, 인기상품 TOP 10을 매일 아침 자동으로 정리해 주는 무료 웹
-            서비스예요. 장 보러 가기 전에 &ldquo;오늘 내 지점 여나&rdquo;와 &ldquo;이번 주 뭐가 싸나&rdquo;를 한 화면에서 확인할 수 있어요.
+            {SITE.name}는 {SITE.description} 장 보러 가기 전에 &ldquo;오늘 내 지점 여나&rdquo;를 한 화면에서 바로 확인할 수 있는 무료 웹 서비스예요.
           </p>
         </header>
 
@@ -49,6 +48,7 @@ export default function About() {
           <h2 className={H2}>데이터 출처와 갱신</h2>
           <ul className="list-disc space-y-1 pl-5 text-muted">
             <li>휴무일: 지점별 의무휴업 규칙 + 코스트픽 지점 페이지에 공지된 휴무 + 직접 확인한 변경 사항</li>
+            {FEATURES.thirdPartyDeals && (
             <li>
               할인·인기상품:{" "}
               <a className="text-brand" href="https://cocodalin.com" target="_blank" rel="noopener">
@@ -60,8 +60,9 @@ export default function About() {
               </a>
               에 공개된 정보. 상품마다 출처를 표시하고 원래 페이지로 연결해요.
             </li>
+            )}
             <li>이용 꿀팁: 코스트코 공식 안내와 언론·카드사 정리를 바탕으로 직접 요약하고 확인일을 적어요.</li>
-            <li>매일 오전 7시(한국 시간)에 자동으로 다시 모아요. 실제 가격·휴무는 지점과 시기에 따라 다를 수 있어요.</li>
+            <li>매일 오전 7시(한국 시간)에 자동으로 다시 모아요. 실제 휴무·영업시간은 지점과 시기에 따라 다를 수 있어요.</li>
           </ul>
         </section>
 
@@ -94,7 +95,9 @@ export default function About() {
           <ul className="list-disc space-y-1 pl-5 text-muted">
             <li>코스트코(Costco)와 상품 브랜드 이름은 각 소유자의 상표예요. 서비스가 무엇을 다루는지 설명하기 위해서만 써요.</li>
             <li>이 서비스는 코스트코 및 코코달인·코스트픽과 제휴하거나 승인받지 않은 개인 프로젝트예요.</li>
-            <li>상품 사진은 출처 사이트와 제조사의 저작물이라 싣지 않아요. 사진과 상세 정보는 각 상품의 출처 링크에서 확인해 주세요.</li>
+            <li>
+              다른 사이트가 만든 할인 목록·순위와 상품 사진은 각 권리자의 것이라 싣지 않아요. 휴무일·영업시간 같은 사실 정보만 출처를 밝혀 정리해요.
+            </li>
             <li>
               권리자께서 표기나 내용에 문제가 있다고 알려 주시면 확인 즉시 고치거나 내릴게요:{" "}
               <a className="text-brand" href="mailto:rey.k@kakao.com">

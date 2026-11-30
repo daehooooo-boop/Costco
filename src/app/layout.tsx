@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: SITE.name,
     title: SITE.name,
-    description: "지점별 휴무일, 이번 주 할인, 인기 TOP 10",
+    description: SITE.tagline,
     url: "/",
     locale: "ko_KR",
   },
