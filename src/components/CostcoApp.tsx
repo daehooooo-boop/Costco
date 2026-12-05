@@ -208,12 +208,9 @@ export function CostcoApp({ data }: { data: AppData }) {
             개인정보·고지
           </Link>
           <span aria-hidden="true">·</span>
-          <span>
-            {SITE.copyright} ·{" "}
-            <a className="text-brand" href={SITE.creator.url} rel="author">
-              Rey.K가 만든 작은 서비스
-            </a>
-          </span>
+          <a className="text-brand" href={SITE.creator.url} rel="author">
+            {SITE.copyright}
+          </a>
         </p>
       </footer>
     </div>
