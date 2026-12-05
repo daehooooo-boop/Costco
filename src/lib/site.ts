@@ -24,7 +24,7 @@ export const SITE = {
     ...(DEALS ? ["코스트코 할인", "코스트코 이번 주 할인", "코스트코 할인상품", "코스트코 인기상품"] : []),
   ],
   creator: { name: "Rey.K", fullName: "김대호", url: "https://reyfarm.app" },
-  copyright: "© 2026 Rey.K",
+  copyright: "© 2026 reyFarm",
 } as const;
 
 /** 홈 하단과 /about에 같은 글로 쓰고, FAQPage 구조화 데이터에도 그대로 넣는다 */

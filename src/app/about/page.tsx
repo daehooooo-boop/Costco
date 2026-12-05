@@ -104,14 +104,13 @@ export default function About() {
                 rey.k@kakao.com
               </a>
             </li>
-            <li>이 서비스의 글, 디자인, 코드는 {SITE.copyright}예요.</li>
+            <li>이 서비스의 글, 디자인, 코드는 {SITE.copyright}이에요.</li>
           </ul>
         </section>
 
         <footer className="text-[13px] text-muted">
-          {SITE.copyright} ·{" "}
           <a className="text-brand" href={SITE.creator.url} rel="author">
-            Rey.K가 만든 작은 서비스 · reyfarm.app
+            {SITE.copyright}
           </a>
         </footer>
       </main>
