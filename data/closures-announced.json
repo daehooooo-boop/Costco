@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T10:08:12.716Z",
+ "updatedAt": "2026-12-11T11:22:30.181Z",
  "source": "costpick.co.kr/holiday",
  "stores": {
   "yangjae": {
@@ -11,7 +11,7 @@
     "open": "08:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "sangbong": {
    "dates": [
@@ -22,7 +22,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "yangpyeong": {
    "dates": [
@@ -33,7 +33,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "gocheok": {
    "dates": [
@@ -44,7 +44,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "gwangmyeong": {
    "dates": [
@@ -55,7 +55,7 @@
     "open": "08:00",
     "close": "21:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "ilsan": {
    "dates": [
@@ -65,7 +65,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "uijeongbu": {
    "dates": [
@@ -76,7 +76,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "gongse": {
    "dates": [
@@ -87,7 +87,7 @@
     "open": "10:00",
     "close": "21:30"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "hanam": {
    "dates": [
@@ -98,7 +98,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "pyeongtaek": {
    "dates": [
@@ -109,7 +109,7 @@
     "open": "10:00",
     "close": "21:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "cheongna": {
    "dates": [
@@ -120,7 +120,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "songdo": {
    "dates": [
@@ -131,7 +131,7 @@
     "open": "09:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "daejeon": {
    "dates": [
@@ -142,7 +142,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "sejong": {
    "dates": [
@@ -153,7 +153,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "cheonan": {
    "dates": [
@@ -164,7 +164,7 @@
     "open": "10:00",
     "close": "21:30"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "daegu": {
    "dates": [
@@ -175,7 +175,7 @@
     "open": "09:00",
     "close": "21:30"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "daegu-innovation": {
    "dates": [
@@ -186,7 +186,7 @@
     "open": "09:30",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "busan": {
    "dates": [
@@ -197,7 +197,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "ulsan": {
    "dates": [
@@ -207,7 +207,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   },
   "gimhae": {
    "dates": [
@@ -218,7 +218,7 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-10"
+   "checkedAt": "2026-12-11"
   }
  }
 }
