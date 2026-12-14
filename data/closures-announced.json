@@ -1,61 +1,56 @@
 {
- "updatedAt": "2026-12-13T09:25:30.795Z",
+ "updatedAt": "2026-12-14T09:50:01.155Z",
  "source": "costpick.co.kr/holiday",
  "stores": {
   "yangjae": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "08:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "sangbong": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "yangpyeong": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "gocheok": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "gwangmyeong": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "08:00",
     "close": "21:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "ilsan": {
    "dates": [
@@ -65,106 +60,97 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "uijeongbu": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "gongse": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "21:30"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "hanam": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "pyeongtaek": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "21:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "cheongna": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "songdo": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "09:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "daejeon": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "sejong": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "cheonan": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "21:30"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "daegu": {
    "dates": [
@@ -175,7 +161,7 @@
     "open": "09:00",
     "close": "21:30"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "daegu-innovation": {
    "dates": [
@@ -186,18 +172,17 @@
     "open": "09:30",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "busan": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "ulsan": {
    "dates": [
@@ -207,18 +192,17 @@
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   },
   "gimhae": {
    "dates": [
-    "2026-12-13",
     "2026-12-27"
    ],
    "hours": {
     "open": "10:00",
     "close": "22:00"
    },
-   "checkedAt": "2026-12-13"
+   "checkedAt": "2026-12-14"
   }
  }
 }
